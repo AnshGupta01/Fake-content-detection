@@ -23,6 +23,8 @@
   <img src="https://img.shields.io/badge/Privacy-100%25%20Client--Side-10B981" alt="Client-Side" />
 </p>
 
+<img width="2414" height="1436" alt="Screenshot 2026-04-29 at 1 38 23 PM" src="https://github.com/user-attachments/assets/b42a6234-339c-447d-abf5-979be9909806" />
+
 ---
 
 ## Overview
