@@ -1,0 +1,8 @@
+{
+	"name": "Reflow",
+	"image": "node:20-slim",
+	"forwardPorts": [
+		5173
+	],
+	"postCreateCommand": "apt-get update && apt-get install -y git wget procps && npm install"
+}
